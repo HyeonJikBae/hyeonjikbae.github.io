@@ -44,8 +44,8 @@ h1 { margin: 0; color: #17212b; font-size: clamp(2rem, 3.5vw, 2.55rem); font-wei
 .portrait-placeholder { width:180px; aspect-ratio:4/5; display:grid; place-items:center; color:#7b8791; background:linear-gradient(145deg,#f1f4f6,#e7ecef); border:1px solid #dfe4e8; }
 .portrait-placeholder span { font-size:.68rem; font-weight:500; letter-spacing:.06em; text-transform:uppercase; }
 
-.section { display: grid; grid-template-columns: 170px 1fr; gap: 55px; padding: 76px 0; border-bottom: 1px solid var(--line); scroll-margin-top: 30px; }
-.section-title h2 { margin: 0; color: #303b45; font-size: .76rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
+.section { display: grid; grid-template-columns: 170px 1fr; gap: 55px; padding: 38px 0; border-bottom: 1px solid var(--line); scroll-margin-top: 30px; }
+.section-title h2 { margin: 0; color: #303b45; font-size: .96rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
 .section-title p { margin: 4px 0 0; color: var(--faint); font-size: .72rem; }
 .section-body > p:first-child { margin-top: 0; }
 .publication { max-width:700px; }
@@ -59,7 +59,8 @@ h1 { margin: 0; color: #17212b; font-size: clamp(2rem, 3.5vw, 2.55rem); font-wei
 .pub-links a { font-size: .75rem; font-weight: 500; }
 
 .education-item { display: flex; justify-content: space-between; gap: 30px; }
-.education-item h3 { margin: 0; color: #28343e; font-size: .96rem; font-weight: 600; }
+.education-item h3 { margin: 0; color: #28343e; font-size: .94rem; font-weight: 600; }
+.education-item h3 .degree { display: inline-block; width: 2.7em; }
 .education-item p { margin: 3px 0 0; color: var(--muted); font-size: .83rem; }
 .education-item > span { flex: 0 0 auto; color: var(--faint); font-size: .75rem; }
 
@@ -72,7 +73,7 @@ footer a { color: var(--muted); }
   .nav-links { gap: 16px; }
   .hero { grid-template-columns:minmax(0,1fr) 135px; gap:38px; min-height:0; padding:58px 0; }
   .portrait-placeholder { width:135px; }
-  .section { grid-template-columns: 1fr; gap: 30px; padding: 57px 0; }
+  .section { grid-template-columns: 1fr; gap: 30px; padding: 29px 0; }
 }
 
 @media (max-width: 510px) {
